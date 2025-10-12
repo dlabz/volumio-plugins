@@ -28,6 +28,6 @@
 		"v-conf": "^1.4.2"
 	},
 	"devDependencies": {
-		"semistandard": "14.2.0"
+		"semistandard": "17.0.0"
 	}
 }
